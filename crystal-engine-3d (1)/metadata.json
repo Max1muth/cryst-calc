@@ -1,0 +1,5 @@
+{
+  "name": "Crystal Engine 3D",
+  "description": "A 3D crystallography tool for visualizing unit cells, Miller planes, and calculating interplanar distances.",
+  "requestFramePermissions": []
+}
